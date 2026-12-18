@@ -1,0 +1,121 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1e1e1e;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+
+.container {
+    background-color: #d9d9d9;
+    width: 100%;
+    min-height: 700px;
+    margin-top: 50px;
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 18px 15px;
+    font-size: 18px;
+}
+
+.search {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+
+.search input {
+    flex: 1;
+    padding: 13px;
+    font-size: 16px;
+    background-color: #d9d9d9;
+    border: 1px solid #555;
+}
+
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.search button {
+    width: 155px;
+}
+
+button:hover {
+    background-color: #333;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 0 20px 20px;
+}
+
+.buttons button {
+    flex: 1;
+    white-space: nowrap;
+}
+
+#table {
+    padding: 0 20px 20px;
+}
+
+.table-box {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #777;
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+}
+
+th {
+    font-weight: normal;
+}
+
+td img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+.gender-heading {
+    margin: 20px 0 10px;
+}
+
+@media(max-width: 900px) {
+    body {
+        padding: 15px;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+    }
+
+    .buttons button {
+        flex: 1 1 30%;
+    }
+}
